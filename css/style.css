@@ -1,0 +1,309 @@
+.login{
+    
+    .d1{
+        
+        width: 89%;
+        height: 700px;
+        display: flex;
+        margin-left: 5.2%;
+        background-color: #f4f4f4;
+        padding-top:240px;
+    }
+    img{
+        width: 40%;
+        height:210px;
+        text-align: center;
+        margin-left: 40px;
+    }
+
+    .d2{
+        width: 55%;
+        height: 350px;
+        margin-top: 50px;
+        margin-left: 3%;
+    }
+    .d3{
+        background-color: white;
+        width: 100%;
+        height: 400px;
+        margin-top: 50px;
+        flex-wrap: wrap;
+        border-radius: 5px;
+        box-shadow: 0.5px 1px 5px rgba(71, 71, 71, 0.52);
+    }
+    .in{
+        height: 65px;
+        width: 90%;
+        margin-left: 5%;
+        margin-top: 15px;
+        border-radius: 5px;
+    }
+
+    .inp{
+        height: 58px;
+        width: 90%;
+        margin-left: 5%;
+        margin-top: 15px;
+        border-radius: 5px;
+        background-color:darkgreen;
+        color: white;
+        font-size: 20px;
+        margin-bottom: 8px;
+    }
+    .li{
+        text-align: center;
+    }
+    hr{
+        width: 90%;
+        margin-left: 5%;
+        margin-top: 22px;
+    }
+
+    .input{
+        background-color: chocolate;
+        color: white;
+        width: 33%;
+        height: 30px;
+        border-radius: 5px;
+        margin-left: 30%;
+        padding-left: 10%;
+        padding-top: 15px;
+        border: 1px solid rgba(111, 110, 110, 0.494);
+    }
+
+    h1{
+        font-size:50px;
+        margin-left: 15%;
+    }
+    .oi{
+        font-weight: 600;
+        margin-left: 10%;
+    }
+    h2{
+        text-align:center;
+    }
+    .d{
+        width: 28%;
+        height: 400px;
+       
+    }
+}
+
+
+.encontre{
+
+    
+    h1{
+        font-size: 30px;
+        font-weight: 600;
+        background:linear-gradient(115deg,rgba(212, 175, 55, 1) 19%, rgba(0, 0, 0, 1) 28%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        
+    }
+    .d1{
+        width: 40%;
+        height: 30px;
+        margin-left: 20px;
+    }
+    .fle{
+        display: flex;
+        padding-top: 7px;
+        margin-bottom: 10px;
+        height: 9%;
+        background-color: white;
+    }
+    .d2{
+        width: 50%;
+        height: 30px;
+        display: flex;
+        margin-left: 13% ;
+
+    }
+    .d3{
+        border-radius: 10px;
+        background-color: white;
+        margin-left: 32%;
+        width: 34.6%;
+        margin-top: 100px;
+    }
+    .p{
+        margin-top: 30px;
+        margin-left: 5%;
+        border-top: 4px solid black;
+        width: 90%;
+        height: 470px;
+        background-color:rgba(182, 181, 181, 0.527);
+        
+    }
+    
+    .i{
+        height: 35px;
+        margin-left: 1%;
+        border-radius: 5px;
+        
+    }
+
+    .in{
+        height: 35px;
+       
+        margin-left: 1%;
+        margin-right: 1%;
+        border-radius: 3px; 
+        background-color: rgb(7, 7, 192);
+        color: white;
+        width: 10%;
+    }
+    .inp{
+        width: 90%;
+        height: 40px;
+        border-radius: 5px;
+        margin-top: 10px;
+    }
+    h3{
+        font-size: 20px;
+        font-weight: 600;
+    }
+    .h3{
+        padding-left: 5%;
+        margin-bottom:22px ;
+        padding-top: 15px;
+    }
+    .a{
+        margin-top: 9px;
+        font-weight: 600;
+        font-size: 15px;
+    }
+
+    .en{
+        border-top: 1px solid rgba(121, 120, 120, 0.466);
+        border-bottom: 1px solid rgba(121, 120, 120, 0.466);
+        padding-left: 5%;
+        padding-top: 13px;
+        padding-bottom: 13px;
+    }
+
+    .cancelar{
+        background-color: darkgrey;
+        border-radius: 4px;
+        margin-left: 48%;
+        margin-right: 1%;
+        height: 30px;
+        padding-left: 10px;
+        padding-right: 10px;
+        margin-bottom: 14px;
+    }
+    .Pesquisar{
+        color: white;
+        background-color: rgb(5, 5, 230);
+        border-radius: 4px;
+        height: 30px;
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+}
+
+
+.cria{
+    background-color: rgba(202, 202, 202, 0.389);
+    
+    h1{
+        font-size: 60px;
+        background:linear-gradient(150deg,rgba(212, 175, 55, 1) 19%, rgba(0, 0, 0, 1) 68%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+    }
+    .d{
+        background-color: white;
+        width: 25%;
+        margin-left: 37%;
+        box-shadow: -1px 1px 8px rgba(108, 108, 108, 0.688);
+    }
+    .h{
+        width: 19%;
+       
+        margin-left: 40%;
+        
+    }
+
+    .d1{
+        
+        text-align:center;
+       
+    }
+    .d2{
+         
+         height: 300px;
+         
+    }
+    .d3{
+        
+        height: 200px;
+    }
+    h2{
+        font-size: 30px ;
+        font-weight: 600;
+    }
+    h3{
+        margin-top: 1%;
+        font-size: 19px;
+    }
+    h4{
+        margin-left: 10px;
+    }
+    h5{
+        margin-left: 20px;
+        font-size: 14px;
+        margin-top: 2px;
+    }
+    .g{
+        display: flex;
+    }
+    .b{
+        border: 2px solid black;
+        margin-right: 2%;
+        border-radius: 5px;
+        padding: 5px;
+        width: 30%;
+        margin-top: 7px;
+        margin-left: 10px;
+    }
+    .i1{
+        width: 46.5%;
+        height: 35px;
+        margin-top: 15px;
+        font-size: 16px;
+        margin-bottom: 14px;
+        margin-left: 10px;
+        border-radius: 5px;
+    }
+    select{
+        width: 30%;
+        height: 35px;
+        margin-top: 7px;
+        margin-bottom: 7px;
+        margin-left: 10px;
+        border-radius: 5px;
+    }
+
+    .i2{
+        width: 96%;
+        margin-top: 12px;
+        height: 40px;
+        border-radius: 5px;
+        margin-left: 10px;
+    }
+    .i3{
+        margin-left: 30%;
+        width: 35%;
+        height: 40px;
+        border-radius: 10px;
+        background-color: rgb(3, 154, 3);
+        color: white;
+    }
+    h6{
+        margin-top: 10px;
+        margin-left: 36%;
+    }
+}
